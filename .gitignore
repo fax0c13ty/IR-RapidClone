@@ -1,0 +1,8 @@
+.venv/
+.ufbt/
+dist/
+build/
+.vscode/
+.clang-format
+compile_commands.json
+.DS_Store

@@ -1,0 +1,19 @@
+name: Build IR RapidClone
+
+on: [push, pull_request]
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build with the official release SDK
+        uses: flipperdevices/flipperzero-ufbt-action@v0.1.4
+        with:
+          task: build
+          sdk-channel: release
+      - name: Check the application package
+        run: test -s dist/ir_rapid_clone.fap

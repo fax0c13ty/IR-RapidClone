@@ -1,0 +1,15 @@
+App(
+    appid="ir_rapid_clone",
+    name="IR RapidClone",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="ir_rapid_clone_app",
+    requires=["gui", "storage", "notification"],
+    stack_size=4 * 1024,
+    sources=["src/*.c"],
+    fap_category="Infrared",
+    fap_icon="images/icon.png",
+    fap_icon_assets="images/ui",
+    fap_author="fax0c13ty",
+    fap_version="1.0",
+    fap_description="Batch IR remote cloner for fast remote backup and migration.",
+)
